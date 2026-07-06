@@ -1,0 +1,24 @@
+{
+  "name": "newsletter",
+  "version": "0.1.0",
+  "description": "Subscribers, mailing lists, and export-ready metadata.",
+  "installed_apps": [
+    "newsletter"
+  ],
+  "url_prefix": "api/newsletter/",
+  "requires_apps": [
+    "auth"
+  ],
+  "dependencies": [
+    "djangorestframework>=3.15"
+  ],
+  "migrations": true,
+  "tags": [
+    "newsletter",
+    "subscribers",
+    "lists",
+    "api"
+  ],
+  "author": "djuxhq",
+  "notes": "Endpoints: /api/newsletter/."
+}
